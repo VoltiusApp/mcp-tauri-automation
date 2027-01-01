@@ -24,7 +24,7 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
-    "webdriverio": "^10.1.0",
+    "webdriverio": "^10.3.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -35,7 +35,7 @@
     "node": ">=22.19.0"
   },
   "overrides": {
-    "glob": "^14.0.2",
+    "glob": "^15.0.16",
     "minimatch": "^11.0.1"
   }
 }
